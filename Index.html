@@ -1,28 +1,31 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>TIANI Marketplace | Malawi</title>
 
 <style>
 * {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 body {
     font-family: Arial, sans-serif;
     background: #f5f7fb;
-    color: #202b3c;
+    color: #172033;
 }
 
 header {
-    background: #102b50;
+    background: #071b3a;
     color: white;
-    padding: 18px 6%;
+    padding: 22px 6%;
+}
+
+nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -33,218 +36,135 @@ header {
 .logo {
     font-size: 27px;
     font-weight: bold;
-    color: #f5c542;
-}
-
-.logo span {
-    color: white;
-}
-
-nav {
-    display: flex;
-    gap: 18px;
-    flex-wrap: wrap;
+    color: #e8b84b;
 }
 
 nav a {
     color: white;
     text-decoration: none;
+    margin-left: 15px;
     font-size: 14px;
 }
 
 .hero {
-    background: linear-gradient(120deg, #102b50, #23558b);
+    background: #0b2853;
     color: white;
-    padding: 65px 7%;
     text-align: center;
+    padding: 65px 20px;
 }
 
 .hero h1 {
-    font-size: 38px;
+    font-size: 34px;
     margin-bottom: 15px;
 }
 
 .hero p {
-    font-size: 17px;
-    margin-bottom: 25px;
+    color: #dce4f1;
+    line-height: 1.6;
 }
 
-.search-box {
+.search {
     max-width: 600px;
-    margin: auto;
+    margin: 25px auto 0;
     display: flex;
-    background: white;
-    border-radius: 8px;
-    overflow: hidden;
+    gap: 8px;
 }
 
-.search-box input {
+.search input {
     flex: 1;
-    padding: 16px;
-    border: none;
-    outline: none;
     min-width: 0;
-    font-size: 15px;
-}
-
-.search-box button {
-    background: #f5c542;
+    padding: 14px;
     border: none;
-    padding: 15px 22px;
-    font-weight: bold;
+    border-radius: 7px;
 }
 
-.container {
+.search button, .gold-button {
+    background: #e8b84b;
+    color: #071b3a;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+section {
     padding: 40px 6%;
 }
 
 .section-title {
+    text-align: center;
     margin-bottom: 25px;
-    font-size: 25px;
-    color: #102b50;
+}
+
+.section-title h2 {
+    color: #071b3a;
+    margin-bottom: 8px;
 }
 
 .categories {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
     gap: 15px;
 }
 
 .category {
     background: white;
-    padding: 23px 10px;
+    padding: 25px 10px;
     text-align: center;
     border-radius: 10px;
-    cursor: pointer;
-    box-shadow: 0 2px 8px #00000010;
-    font-weight: bold;
+    box-shadow: 0 2px 10px #00000010;
 }
 
-.category:hover {
-    background: #fff4cf;
-}
-
-.products {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
-    gap: 20px;
-}
-
-.product {
-    background: white;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 2px 10px #00000012;
-}
-
-.product img {
-    width: 100%;
-    height: 170px;
-    object-fit: cover;
-}
-
-.product-info {
-    padding: 15px;
-}
-
-.product-info h3 {
-    margin-bottom: 8px;
-}
-
-.price {
-    color: #176b42;
-    font-weight: bold;
-    margin: 10px 0;
-}
-
-.product button {
-    background: #102b50;
-    color: white;
-    border: none;
-    padding: 11px;
-    width: 100%;
-    border-radius: 5px;
-    cursor: pointer;
-}
-
-.sell-section {
-    background: #fff4cf;
-    padding: 40px 6%;
-    text-align: center;
-}
-
-.sell-section h2 {
-    color: #102b50;
+.category .icon {
+    font-size: 35px;
     margin-bottom: 12px;
 }
 
-.form-section {
-    background: white;
-    max-width: 550px;
-    margin: 35px auto;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 2px 12px #00000012;
-}
-
-.form-section h2 {
-    margin-bottom: 20px;
-    color: #102b50;
-}
-
-.form-section input,
-.form-section select,
-.form-section textarea {
-    width: 100%;
-    padding: 13px;
-    margin-bottom: 14px;
-    border: 1px solid #ddd;
-    border-radius: 6px;
+.category h3 {
     font-size: 15px;
 }
 
-.main-button {
-    background: #f5c542;
-    color: #102b50;
-    padding: 13px 22px;
-    border: none;
-    border-radius: 6px;
-    font-weight: bold;
-    cursor: pointer;
+.seller {
+    background: #071b3a;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.seller h2 {
+    color: #e8b84b;
+    margin-bottom: 12px;
+}
+
+.seller p {
+    line-height: 1.6;
+    margin-bottom: 20px;
 }
 
 footer {
-    background: #102b50;
+    background: #041126;
     color: white;
     text-align: center;
-    padding: 30px 15px;
-    margin-top: 30px;
-}
-
-footer p {
-    margin: 8px;
+    padding: 25px 15px;
+    line-height: 1.8;
 }
 
 @media(max-width: 600px) {
-    header {
-        justify-content: center;
-        text-align: center;
-    }
-
     nav {
         justify-content: center;
     }
 
-    .hero {
-        padding: 45px 5%;
+    nav a {
+        margin: 5px;
     }
 
     .hero h1 {
         font-size: 27px;
     }
 
-    .container {
-        padding: 30px 5%;
+    .search {
+        flex-direction: column;
     }
 }
 </style>
@@ -253,407 +173,92 @@ footer p {
 <body>
 
 <header>
-    <div class="logo">TIANI <span>MARKETPLACE</span></div>
-
-    <nav>
+<nav>
+    <div class="logo">TIANI</div>
+    <div>
         <a href="#home">Home</a>
         <a href="#categories">Categories</a>
-        <a href="#products">Products</a>
         <a href="#sell">Sell on TIANI</a>
-        <a href="#register">Register</a>
-    </nav>
+    </div>
+</nav>
 </header>
 
-<section class="hero" id="home">
-
+<div class="hero" id="home">
     <h1>Welcome to TIANI Marketplace</h1>
+    <p>Connecting Buyers and Sellers Across Malawi 🇲🇼</p>
+    <p>Discover products. Connect with sellers. Shop smarter.</p>
 
-    <p>Discover products. Connect with sellers. Shop across Malawi.</p>
-
-    <div class="search-box">
-        <input
-            type="text"
-            id="searchInput"
-            placeholder="Search phones, clothes, TVs..."
-        >
-
-        <button onclick="searchProducts()">Search</button>
+    <div class="search">
+        <input type="text" placeholder="Search for products...">
+        <button type="button">Search</button>
     </div>
+</div>
 
-</section>
-
-<section class="container" id="categories">
-
-    <h2 class="section-title">Explore Categories</h2>
+<section id="categories">
+    <div class="section-title">
+        <h2>Explore Categories</h2>
+        <p>Discover products available on TIANI Marketplace.</p>
+    </div>
 
     <div class="categories">
 
-        <div class="category" onclick="filterCategory('Fashion')">
-            👕<br>Fashion
+        <div class="category">
+            <div class="icon">📱</div>
+            <h3>Phones</h3>
         </div>
 
-        <div class="category" onclick="filterCategory('Electronics')">
-            📱<br>Electronics
+        <div class="category">
+            <div class="icon">📺</div>
+            <h3>Televisions</h3>
         </div>
 
-        <div class="category" onclick="filterCategory('Vehicles')">
-            🚗<br>Vehicles
+        <div class="category">
+            <div class="icon">👕</div>
+            <h3>Fashion</h3>
         </div>
 
-        <div class="category" onclick="filterCategory('Furniture')">
-            🛋️<br>Furniture
+        <div class="category">
+            <div class="icon">🚗</div>
+            <h3>Cars</h3>
         </div>
 
-        <div class="category" onclick="filterCategory('Cameras')">
-            📷<br>Cameras
+        <div class="category">
+            <div class="icon">📷</div>
+            <h3>Cameras</h3>
         </div>
 
-        <div class="category" onclick="filterCategory('Groceries')">
-            🛒<br>Groceries
+        <div class="category">
+            <div class="icon">🛒</div>
+            <h3>Groceries</h3>
+        </div>
+
+        <div class="category">
+            <div class="icon">🪑</div>
+            <h3>Furniture</h3>
+        </div>
+
+        <div class="category">
+            <div class="icon">💻</div>
+            <h3>Computers</h3>
         </div>
 
     </div>
-
 </section>
 
-<section class="container" id="products">
-
-    <h2 class="section-title">Featured Products</h2>
-
-    <div class="products" id="productList">
-
-    </div>
-
-</section>
-
-<section class="sell-section" id="sell">
-
-    <h2>Grow Your Business with TIANI</h2>
-
-    <p>Are you a seller? List your products and connect with buyers.</p>
-
-    <br>
-
-    <a href="#sellerForm">
-        <button class="main-button">Start Selling</button>
-    </a>
-
-</section>
-
-<section class="form-section" id="register">
-
-    <h2>Buyer Registration</h2>
-
-    <form id="buyerForm">
-
-        <input type="text" id="buyerName"
-        placeholder="Full Name" required>
-
-        <input type="email" id="buyerEmail"
-        placeholder="Email Address" required>
-
-        <input type="tel" id="buyerPhone"
-        placeholder="Phone Number" required>
-
-        <button class="main-button" type="submit">
-            Register as Buyer
-        </button>
-
-    </form>
-
-    <p id="buyerMessage"></p>
-
-</section>
-
-<section class="form-section" id="sellerForm">
-
-    <h2>Seller Registration</h2>
-
-    <form id="sellerRegistration">
-
-        <input type="text" id="sellerName"
-        placeholder="Business / Seller Name" required>
-
-        <input type="tel" id="sellerPhone"
-        placeholder="Phone Number" required>
-
-        <input type="email" id="sellerEmail"
-        placeholder="Email Address">
-
-        <button class="main-button" type="submit">
-            Register as Seller
-        </button>
-
-    </form>
-
-    <p id="sellerMessage"></p>
-
-</section>
-
-<section class="form-section">
-
-    <h2>List Your Product</h2>
-
-    <form id="productForm">
-
-        <input type="text" id="productName"
-        placeholder="Product Name" required>
-
-        <select id="productCategory" required>
-
-            <option value="">Choose Category</option>
-            <option>Fashion</option>
-            <option>Electronics</option>
-            <option>Vehicles</option>
-            <option>Furniture</option>
-            <option>Cameras</option>
-            <option>Groceries</option>
-
-        </select>
-
-        <input type="number" id="productPrice"
-        placeholder="Price in MWK" min="1" required>
-
-        <input type="url" id="productImage"
-        placeholder="Product Image URL" required>
-
-        <input type="tel" id="contactNumber"
-        placeholder="WhatsApp Number (e.g. 265991234567)"
-        required>
-
-        <button class="main-button" type="submit">
-            Publish Product
-        </button>
-
-    </form>
-
-    <p id="productMessage"></p>
-
-</section>
+<div class="seller" id="sell">
+    <h2>Sell on TIANI Marketplace</h2>
+    <p>Are you a business owner or seller in Malawi?<br>
+    Connect with potential customers through TIANI Marketplace.</p>
+    <button class="gold-button" type="button">
+        Start Selling
+    </button>
+</div>
 
 <footer>
-
-    <h2>TIANI MARKETPLACE</h2>
-
-    <p>Connecting Malawi's Buyers and Sellers.</p>
-
+    <p><strong>TIANI Marketplace</strong></p>
+    <p>Built in Malawi, for Malawi 🇲🇼</p>
     <p>© 2026 TIANI Marketplace. All rights reserved.</p>
-
 </footer>
-
-<script>
-
-const sampleProducts = [
-{
-name: "Smartphone",
-category: "Electronics",
-price: "250000",
-image: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500"
-},
-{
-name: "Fashion Clothing",
-category: "Fashion",
-price: "35000",
-image: "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=500"
-},
-{
-name: "Modern Furniture",
-category: "Furniture",
-price: "180000",
-image: "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500"
-},
-{
-name: "Digital Camera",
-category: "Cameras",
-price: "450000",
-image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500"
-}
-];
-
-let products = JSON.parse(
-    localStorage.getItem("tianiProducts") || "null"
-) || sampleProducts;
-
-function saveProducts() {
-    localStorage.setItem(
-        "tianiProducts",
-        JSON.stringify(products)
-    );
-}
-
-function displayProducts(items = products) {
-
-    const list = document.getElementById("productList");
-
-    list.innerHTML = "";
-
-    if (items.length === 0) {
-        list.innerHTML = "<p>No products found.</p>";
-        return;
-    }
-
-    items.forEach(product => {
-
-        const card = document.createElement("div");
-
-        card.className = "product";
-
-        const img = document.createElement("img");
-        img.src = product.image;
-        img.alt = product.name;
-
-        const info = document.createElement("div");
-        info.className = "product-info";
-
-        const title = document.createElement("h3");
-        title.textContent = product.name;
-
-        const category = document.createElement("p");
-        category.textContent = product.category;
-
-        const price = document.createElement("p");
-        price.className = "price";
-        price.textContent =
-            "MWK " + Number(product.price).toLocaleString();
-
-        const button = document.createElement("button");
-        button.textContent = "Contact Seller";
-
-        button.onclick = function() {
-
-            if (product.phone) {
-                window.open(
-                    "https://wa.me/" + product.phone,
-                    "_blank"
-                );
-            } else {
-                alert("This is a sample product. Seller contact is not available yet.");
-            }
-
-        };
-
-        info.append(title, category, price, button);
-        card.append(img, info);
-        list.appendChild(card);
-
-    });
-
-}
-
-function searchProducts() {
-
-    const query = document.getElementById("searchInput")
-        .value.toLowerCase();
-
-    const results = products.filter(product =>
-        product.name.toLowerCase().includes(query) ||
-        product.category.toLowerCase().includes(query)
-    );
-
-    displayProducts(results);
-
-}
-
-function filterCategory(category) {
-
-    const results = products.filter(product =>
-        product.category === category
-    );
-
-    displayProducts(results);
-
-    document.getElementById("products")
-        .scrollIntoView({behavior: "smooth"});
-
-}
-
-document.getElementById("buyerForm")
-.addEventListener("submit", function(e) {
-
-    e.preventDefault();
-
-    const buyer = {
-        name: buyerName.value,
-        email: buyerEmail.value,
-        phone: buyerPhone.value
-    };
-
-    let buyers = JSON.parse(
-        localStorage.getItem("tianiBuyers") || "[]"
-    );
-
-    buyers.push(buyer);
-
-    localStorage.setItem(
-        "tianiBuyers",
-        JSON.stringify(buyers)
-    );
-
-    buyerMessage.textContent =
-        "Registration saved on this device!";
-
-    this.reset();
-
-});
-
-document.getElementById("sellerRegistration")
-.addEventListener("submit", function(e) {
-
-    e.preventDefault();
-
-    const seller = {
-        name: sellerName.value,
-        phone: sellerPhone.value,
-        email: sellerEmail.value
-    };
-
-    let sellers = JSON.parse(
-        localStorage.getItem("tianiSellers") || "[]"
-    );
-
-    sellers.push(seller);
-
-    localStorage.setItem(
-        "tianiSellers",
-        JSON.stringify(sellers)
-    );
-
-    sellerMessage.textContent =
-        "Seller registration saved on this device!";
-
-    this.reset();
-
-});
-
-document.getElementById("productForm")
-.addEventListener("submit", function(e) {
-
-    e.preventDefault();
-
-    const product = {
-        name: document.getElementById("productName").value,
-        category: document.getElementById("productCategory").value,
-        price: document.getElementById("productPrice").value,
-        image: document.getElementById("productImage").value,
-        phone: document.getElementById("contactNumber").value
-    };
-
-    products.unshift(product);
-
-    saveProducts();
-
-    displayProducts();
-
-    productMessage.textContent =
-        "Product added successfully on this device!";
-
-    this.reset();
-
-});
-
-displayProducts();
-
-</script>
 
 </body>
 </html>
